@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colorful Login Page</title>
+
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="login-box">
+
+        <h1>Login</h1>
+
+        <!-- Username -->
+
+        <div class="input-box">
+            <i class="fa-solid fa-user"></i>
+            <input type="text" id="username" placeholder="Username">
+        </div>
+
+        <!-- Password -->
+
+        <div class="input-box">
+            <i class="fa-solid fa-lock"></i>
+            <input type="password" id="password" placeholder="Password">
+        </div>
+
+        <!-- Login Button -->
+
+        <button type="button" onclick="login()">Login</button>
+
+        <!-- Horizontal Line -->
+
+        <div class="line"></div>
+
+        <!-- Signup -->
+
+        <p>
+            Don't have an account?
+            <a href="register.html">Sign Up</a>
+        </p>
+
+    </div>
+
+    <!-- JavaScript -->
+
+    <script>
+
+        function login(){
+
+            // Correct Username & Password
+
+            let correctUsername = "621324243050";
+            let correctPassword = "kncet#2024";
+
+            // User Entered Values
+
+            let username = document.getElementById("username").value;
+            let password = document.getElementById("password").value;
+
+            // Checking Login
+
+            if(username === correctUsername && password === correctPassword){
+
+                alert("Login Successful!");
+
+                // Go to Dashboard
+
+                window.location.href = "../DASHBOARD/dashboard.html";
+
+            }
+
+            else{
+
+                alert("Invalid Username or Password");
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>

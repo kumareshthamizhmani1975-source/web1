@@ -1,0 +1,224 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    /* Multicolor Background */
+
+    background:linear-gradient(
+        135deg,
+        #ff0080,
+        #7928ca,
+        #00c6ff,
+        #00ff88,
+        #ffcc00
+    );
+
+    background-size:400% 400%;
+
+    animation:bgMove 10s infinite alternate;
+}
+
+/* Background Animation */
+
+@keyframes bgMove{
+    0%{
+        background-position:left;
+    }
+
+    100%{
+        background-position:right;
+    }
+}
+
+/* Login Box */
+
+.login-box{
+    width:400px;
+    padding:45px;
+    border-radius:20px;
+
+    background:rgba(255,255,255,0.15);
+
+    backdrop-filter:blur(12px);
+
+    box-shadow:0 8px 25px rgba(0,0,0,0.3);
+
+    transition:0.5s;
+}
+
+/* Hover Effect */
+
+.login-box:hover{
+    transform:scale(1.03);
+
+    box-shadow:
+    0 0 20px #ff0080,
+    0 0 30px #00c6ff,
+    0 0 40px #00ff88;
+}
+
+/* Heading */
+
+.login-box h1{
+    text-align:center;
+    color:white;
+    margin-bottom:35px;
+    font-size:42px;
+}
+
+/* Input Box */
+
+.input-box{
+    position:relative;
+    margin-bottom:25px;
+}
+
+/* Icons */
+
+.input-box i{
+    position:absolute;
+    top:18px;
+    left:15px;
+    color:white;
+    font-size:18px;
+}
+
+/* Inputs */
+
+.input-box input{
+    width:100%;
+    padding:15px 15px 15px 45px;
+
+    border:none;
+    outline:none;
+
+    border-radius:10px;
+
+    font-size:17px;
+
+    background:rgba(255,255,255,0.2);
+
+    color:white;
+
+    transition:0.4s;
+}
+
+/* Placeholder */
+
+.input-box input::placeholder{
+    color:white;
+}
+
+/* Hover */
+
+.input-box input:hover{
+    background:rgba(255,255,255,0.35);
+
+    box-shadow:
+    0 0 10px #ff00ff,
+    0 0 20px #00ffff;
+}
+
+/* Focus */
+
+.input-box input:focus{
+    transform:scale(1.02);
+
+    box-shadow:
+    0 0 15px #ffcc00,
+    0 0 25px #00ffcc;
+}
+
+/* Login Button */
+
+button{
+    width:100%;
+    padding:14px;
+
+    border:none;
+    border-radius:10px;
+
+    font-size:22px;
+    font-weight:bold;
+
+    color:white;
+
+    cursor:pointer;
+
+    background:linear-gradient(
+        90deg,
+        #ff0080,
+        #7928ca,
+        #00c6ff
+    );
+
+    background-size:300%;
+
+    transition:0.5s;
+}
+
+/* Button Hover */
+
+button:hover{
+    background-position:right;
+
+    transform:scale(1.05);
+
+    box-shadow:
+    0 0 15px #ff0080,
+    0 0 25px #00c6ff,
+    0 0 35px #00ff88;
+}
+
+/* Horizontal Line */
+
+.line{
+    width:100%;
+    height:2px;
+
+    margin:30px 0;
+
+    background:linear-gradient(
+        to right,
+        #ff0080,
+        #00c6ff,
+        #00ff88
+    );
+}
+
+/* Text */
+
+p{
+    text-align:center;
+    color:white;
+    font-size:16px;
+}
+
+/* Signup Link */
+
+p a{
+    color:#ffeb3b;
+    text-decoration:none;
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+/* Link Hover */
+
+p a:hover{
+    color:#00ffff;
+
+    text-shadow:
+    0 0 10px white,
+    0 0 20px #00ffff;
+}
